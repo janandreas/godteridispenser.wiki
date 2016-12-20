@@ -1,1 +1,1 @@
-Added custom footer
+Added custom footer. Legge til mere tekst
