@@ -1,1 +1,1 @@
-Added a custom sidebar
+Added a custom sidebar. Kan legge til mere tekst her også
